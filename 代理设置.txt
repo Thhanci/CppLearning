@@ -1,0 +1,2 @@
+PS D:\code\c++\c++Learning> git config --global http.proxy http://127.0.0.1:7897
+PS D:\code\c++\c++Learning> git config --global https.proxy http://127.0.0.1:7897
