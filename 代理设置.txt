@@ -1,2 +1,4 @@
 PS D:\code\c++\c++Learning> git config --global http.proxy http://127.0.0.1:7897
 PS D:\code\c++\c++Learning> git config --global https.proxy http://127.0.0.1:7897
+
+【C语言 转 C++ 简单教程】https://www.bilibili.com/video/BV1UE411j7Ti?p=6&vd_source=3424baa0ba17a6687e097f58c68731c5
